@@ -1,5 +1,9 @@
 # Node.js HTTP Clients Benchmark
 
+Published by HasData, the company behind the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-benchmark).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-benchmark) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-benchmark)
+
 ![HasData, the company that ran the benchmark](banner.png)
 
 Throughput under load for four Node.js HTTP clients, `fetch`, `axios`, `node-fetch` and `undici.request`, measured against a local server so the network doesn't add noise. The numbers back the benchmark sections of [our Node.js fetch guide](https://hasdata.com/blog/nodejs-fetch-api?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-api&utm_content=nodejs-fetch-benchmark-readme) and [axios vs fetch](https://hasdata.com/blog/axios-vs-fetch?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-api&utm_content=nodejs-fetch-benchmark-readme).
