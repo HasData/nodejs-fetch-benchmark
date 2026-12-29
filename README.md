@@ -44,6 +44,8 @@ node throughput.mjs
 
 The run writes `results/throughput_results.json` next to the script and takes a few minutes, most of it at the low-concurrency levels.
 
+This benchmark was run by the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-api&utm_content=nodejs-fetch-benchmark-readme-link) under one key.
+
 ## Disclaimer
 
 The benchmark talks only to its own local server. The article links above show how the same clients behave against real sites, where jurisdiction and terms decide what is appropriate. [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=nodejs-fetch-api&utm_content=nodejs-fetch-benchmark-readme) covers how we think about that question.
