@@ -1,14 +1,12 @@
 {
-  "name": "http-clients",
+  "name": "nodejs-fetch-benchmark",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "private": true,
+  "description": "Throughput of Node.js HTTP clients: fetch, axios, node-fetch and undici",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "bench": "node throughput.mjs"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
     "axios": "^1.20.0",
     "node-fetch": "^3.3.2",
